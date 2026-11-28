@@ -30,22 +30,5 @@
     "newsUrl": "https://pubg.com/zh-cn/events/notice/11328",
     "kind": "event",
     "source": "events"
-  },
-  {
-    "title": "特殊空投 - 2026年10月",
-    "summary": "特殊空投 - 2026年10月",
-    "postId": 11183,
-    "category": "event",
-    "labels": [
-      "label_pc",
-      "label_console"
-    ],
-    "createdAt": "2026-10-14 04:06:44",
-    "displayTime": "2026-10-14 05:04:22",
-    "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/events/20261014/W0syMc4r.jpg",
-    "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/events/20261014/W0syMc4r_thumb.jpg",
-    "newsUrl": "https://pubg.com/zh-cn/events/notice/11183",
-    "kind": "event",
-    "source": "events"
   }
 ]
