@@ -15,6 +15,23 @@
     "expireAt": "2026-12-18 15:00:00"
   },
   {
+    "title": "特殊空投 - 2026年12月",
+    "summary": "特殊空投 - 2026年12月",
+    "postId": 11422,
+    "category": "event",
+    "labels": [
+      "label_pc",
+      "label_console"
+    ],
+    "createdAt": "2026-12-02 03:07:10",
+    "displayTime": "2026-12-02 05:00:00",
+    "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/events/20261202/05FA5UVO.jpg",
+    "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/events/20261202/05FA5UVO_thumb.jpg",
+    "newsUrl": "https://pubg.com/zh-cn/events/notice/11422",
+    "kind": "event",
+    "source": "events"
+  },
+  {
     "title": "特殊空投 - 2026年11月",
     "summary": "特殊空投 - 2026年11月",
     "postId": 11328,
